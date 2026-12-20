@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+
+# Local data and generated vector database
+chroma_langchain_db/
+
+# Local configuration and operating system files
+.env
+.DS_Store
+
+# Test and lint caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
